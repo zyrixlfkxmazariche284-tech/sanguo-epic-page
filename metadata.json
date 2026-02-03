@@ -1,0 +1,8 @@
+{
+  "name": "Copy of 三国演义 · 史诗交互页",
+  "description": "一个融合古典美学与现代交互技术的《三国演义》书籍介绍页面，包含剧情演化、势力分布图表及AI战略家咨询功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
